@@ -1,24 +1,7 @@
-# pomodorotimer-vue
+# Pomodoro Timer (Vue)
 
-## Project setup
-```
-npm install
-```
+Mohammad's rebuild of his Pomodoro timer as a Vue 3 single-file component, using the Composition API (`ref`, `computed`) for the countdown, start/pause/resume, reset and custom duration.
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+**Stack:** Vue 3, Vue CLI, JavaScript
 
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+**Run:** `npm install`, then `npm run serve`.
